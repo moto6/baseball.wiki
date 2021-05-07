@@ -7,9 +7,10 @@
 |  번호  | 구분     | URL   |
 | :----: | :-----: | ----- |
 |1| 게임목록화면 |/games|
-|2| 게임진행화면(공/수) |/games/|
-|3| 게임별 모든정보 |/games/{gameId}|
-|4| 팀별 승점 정보 |/teams|
+|2| 게임진행화면(공격) |/games/progress/offense|
+|3| 게임진행화면(수비) |/games/progress/defense|
+|4| 게임별 모든정보 |/games/{gameId}|
+|5| 팀별 승점 정보 |/teams|
 
 <br>
 
