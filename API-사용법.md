@@ -27,8 +27,8 @@
 # 2. Response 포맷
 <br>
 
-### 1. 게임목록화면 GET >> /banchan/best 
-- 링크 : http://13.125.229.168:8080/banchan/best
+### 1. 게임목록화면 GET >> /games
+- 링크 : http://@@@/games
 ```json
 [{
 	"matchId": 1,
