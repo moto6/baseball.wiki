@@ -24,13 +24,24 @@
 <br><br><br>
 
 # 2. Response 포맷
-### 1. 리스트 메인요리 GET >> /banchan/best 
-- http://13.125.229.168:8080/banchan/best
+<br>
+
+### 1. 게임목록화면 GET >> /banchan/best 
+- 링크 : http://13.125.229.168:8080/banchan/best
 ```json
 
 ```
-### 2. 리스트 베스트 카테고리 GET >> /banchan/best/{categoryId}
-http://13.125.229.168:8080/banchan/best/1
+<br>
+
+### 2. 게임별 모든정보 GET >> /banchan/best/{categoryId}
+- 링크 : http://13.125.229.168:8080/banchan/best/1
+```json
+
+```
+<br>
+
+### 4. 팀별 승점 정보 GET >> //teams
+- 링크 : http://
 ```json
 
 ```
