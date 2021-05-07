@@ -62,7 +62,21 @@
 ```
 <br>
 
-### 2. 게임별 모든정보 GET >> /banchan/best/{categoryId}
+### 2. 게임진행화면(공격) >> /games/progress/offense
+- 링크 : http://@@@@/games/progress/offense
+```json
+
+```
+<br>
+
+### 3. 게임진행화면(수비) >> /games/progress/dffense
+- 링크 : http://@@@/games/progress/dffense
+```json
+
+```
+<br>
+
+### 4. 게임별 모든정보 GET >> /banchan/best/{categoryId}
 - 링크 : http://13.125.229.168:8080/banchan/best/1
 ```json
 
