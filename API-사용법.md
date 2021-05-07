@@ -41,8 +41,57 @@
 ```
 <br>
 
-### 4. 팀별 승점 정보 GET >> //teams
+### 5. 팀별 승점 정보 GET >> //teams
 - 링크 : http://
 ```json
-
+[{
+	"teamId": 7,
+	"win": 12,
+	"lose": 8,
+	"draw": 2,
+	"victoryPoint": 38,
+	"teamName": "Giants"
+}, {
+	"teamId": 1,
+	"win": 10,
+	"lose": 10,
+	"draw": 2,
+	"victoryPoint": 32,
+	"teamName": "Tigers"
+}, {
+	"teamId": 6,
+	"win": 9,
+	"lose": 11,
+	"draw": 2,
+	"victoryPoint": 29,
+	"teamName": "Eagles"
+}, {
+	"teamId": 5,
+	"win": 7,
+	"lose": 13,
+	"draw": 2,
+	"victoryPoint": 23,
+	"teamName": "Lions"
+}, {
+	"teamId": 4,
+	"win": 5,
+	"lose": 15,
+	"draw": 2,
+	"victoryPoint": 17,
+	"teamName": "Dinos"
+}, {
+	"teamId": 3,
+	"win": 3,
+	"lose": 17,
+	"draw": 2,
+	"victoryPoint": 11,
+	"teamName": "Twins"
+}, {
+	"teamId": 2,
+	"win": 1,
+	"lose": 19,
+	"draw": 2,
+	"victoryPoint": 5,
+	"teamName": "Bears"
+}]
 ```
