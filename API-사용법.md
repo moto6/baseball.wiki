@@ -76,8 +76,8 @@
 ```
 <br>
 
-### 4. 게임별 모든정보 GET >> /banchan/best/{categoryId}
-- 링크 : http://13.125.229.168:8080/banchan/best/1
+### 4. 게임별 모든정보 GET >> /games/{gameId}
+- 링크 : http://@@@/games/{gameId}
 ```json
 
 ```
