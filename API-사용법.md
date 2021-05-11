@@ -146,20 +146,65 @@
 - 링크 : http://3.35.226.74/teams/num/1
 ```json
 {
-	"teamId": 1,
-	"teamName": "Tigers",
-	"win": 10,
-	"lose": 10,
+	"teamId": 2,
+	"teamName": "Bears",
+	"win": 1,
+	"lose": 19,
 	"draw": 2,
-	"victoryPoint": 32,
+	"victoryPoint": 5,
 	"members": [{
-		"name": "Seon Dong yeal",
-		"uniformNumber": 11,
-		"playedGames": 20,
-		"atBat": 5,
-		"hit": 8,
-		"ball": 11,
-		"strike": 20,
+		"name": "손민한",
+		"uniformNumber": 411,
+		"playedGames": 120,
+		"atBat": 355,
+		"hit": 158,
+		"ball": 111,
+		"strike": 1,
+		"battingAverage": null
+	}, {
+		"name": "김응국",
+		"uniformNumber": 140,
+		"playedGames": 720,
+		"atBat": 645,
+		"hit": 158,
+		"ball": 41,
+		"strike": 201,
+		"battingAverage": null
+	}, {
+		"name": "로드리게스",
+		"uniformNumber": 229,
+		"playedGames": 200,
+		"atBat": 5445,
+		"hit": 444,
+		"ball": 112,
+		"strike": 132,
+		"battingAverage": null
+	}, {
+		"name": "산쵸스",
+		"uniformNumber": 224,
+		"playedGames": 839,
+		"atBat": 144,
+		"hit": 445,
+		"ball": 456,
+		"strike": 485,
+		"battingAverage": null
+	}, {
+		"name": "효도르",
+		"uniformNumber": 345,
+		"playedGames": 3245,
+		"atBat": 123,
+		"hit": 235,
+		"ball": 152,
+		"strike": 998,
+		"battingAverage": null
+	}, {
+		"name": "김추찬",
+		"uniformNumber": 2247,
+		"playedGames": 567,
+		"atBat": 546,
+		"hit": 346,
+		"ball": 823,
+		"strike": 662,
 		"battingAverage": null
 	}]
 }
@@ -178,13 +223,58 @@
 	"draw": 2,
 	"victoryPoint": 32,
 	"members": [{
-		"name": "Seon Dong yeal",
-		"uniformNumber": 11,
-		"playedGames": 20,
-		"atBat": 5,
-		"hit": 8,
-		"ball": 11,
-		"strike": 20,
+		"name": "최동원",
+		"uniformNumber": 411,
+		"playedGames": 120,
+		"atBat": 355,
+		"hit": 1518,
+		"ball": 111,
+		"strike": 120,
+		"battingAverage": null
+	}, {
+		"name": "이대호",
+		"uniformNumber": 140,
+		"playedGames": 720,
+		"atBat": 6454,
+		"hit": 158,
+		"ball": 411,
+		"strike": 201,
+		"battingAverage": null
+	}, {
+		"name": "윤학길",
+		"uniformNumber": 229,
+		"playedGames": 2200,
+		"atBat": 545,
+		"hit": 444,
+		"ball": 112,
+		"strike": 132,
+		"battingAverage": null
+	}, {
+		"name": "손섭",
+		"uniformNumber": 2224,
+		"playedGames": 839,
+		"atBat": 144,
+		"hit": 445,
+		"ball": 456,
+		"strike": 485,
+		"battingAverage": null
+	}, {
+		"name": "강민호",
+		"uniformNumber": 345,
+		"playedGames": 345,
+		"atBat": 123,
+		"hit": 235,
+		"ball": 152,
+		"strike": 98,
+		"battingAverage": null
+	}, {
+		"name": "염김종석",
+		"uniformNumber": 247,
+		"playedGames": 567,
+		"atBat": 546,
+		"hit": 346,
+		"ball": 83,
+		"strike": 662,
 		"battingAverage": null
 	}]
 }
