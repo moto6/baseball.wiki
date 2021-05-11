@@ -11,6 +11,8 @@
 |3| 게임진행화면(수비) |/games/progress/defense|
 |4| 게임별 모든정보 |/games/{gameId}|
 |5| 팀별 승점 정보 |/teams|
+|6| 팀 정보(숫자로) | /teams/{teamId}|
+|7| 팀 정보(문자로) | /teams/{teamName}|
 
 <br>
 
