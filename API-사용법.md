@@ -11,7 +11,7 @@
 |3| 게임진행화면(수비) |/games/progress/defense|
 |4| 게임별 모든정보 |/games/{gameId}|
 |5| 팀별 승점 정보 |/teams|
-|6| 팀 정보(숫자로) | /teams/{teamId}|
+|6| 팀 정보(숫자로) | /teams/num/{teamId}|
 |7| 팀 정보(문자로) | /teams/{teamName}|
 
 <br>
@@ -139,3 +139,22 @@
 	"teamName": "Bears"
 }]
 ```
+
+<br><br><br>
+
+### 6. 팀 정보(숫자로) >> /teams/num/{teamId}
+- 링크 : http://3.35.226.74/teams/num/1
+```json
+
+```
+
+<br><br><br>
+
+### 7. 팀 정보(문자로) >> /teams/{teamName}
+- 링크 : http://3.35.226.74/teams/Tigers
+```json
+
+```
+
+<br><br><br>
+
