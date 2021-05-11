@@ -79,9 +79,152 @@
 <br>
 
 ### 4. 게임별 모든정보 GET >> /games/{gameId}
-- 링크 : http://3.35.226.74/games/{gameId}
+- 링크 : http://3.35.226.74/games/1
 ```json
-
+[{
+	"matchId": null,
+	"inning": 1,
+	"turn": "TOP/AWAY",
+	"strike": 0,
+	"ball": 0,
+	"out": 0,
+	"pitcher": null,
+	"batter": null,
+	"homePoint": 0,
+	"awayPoint": 0
+}, {
+	"matchId": null,
+	"inning": 1,
+	"turn": "TOP/AWAY",
+	"strike": 1,
+	"ball": 0,
+	"out": 0,
+	"pitcher": null,
+	"batter": null,
+	"homePoint": 0,
+	"awayPoint": 0
+}, {
+	"matchId": null,
+	"inning": 1,
+	"turn": "TOP/AWAY",
+	"strike": 2,
+	"ball": 0,
+	"out": 0,
+	"pitcher": null,
+	"batter": null,
+	"homePoint": 0,
+	"awayPoint": 0
+}, {
+	"matchId": null,
+	"inning": 1,
+	"turn": "TOP/AWAY",
+	"strike": 3,
+	"ball": 0,
+	"out": 0,
+	"pitcher": null,
+	"batter": null,
+	"homePoint": 0,
+	"awayPoint": 0
+}, {
+	"matchId": null,
+	"inning": 1,
+	"turn": "TOP/AWAY",
+	"strike": 0,
+	"ball": 0,
+	"out": 0,
+	"pitcher": null,
+	"batter": null,
+	"homePoint": 0,
+	"awayPoint": 0
+}, {
+	"matchId": null,
+	"inning": 1,
+	"turn": "TOP/AWAY",
+	"strike": 0,
+	"ball": 1,
+	"out": 0,
+	"pitcher": null,
+	"batter": null,
+	"homePoint": 0,
+	"awayPoint": 0
+}, {
+	"matchId": null,
+	"inning": 1,
+	"turn": "TOP/AWAY",
+	"strike": 0,
+	"ball": 2,
+	"out": 0,
+	"pitcher": null,
+	"batter": null,
+	"homePoint": 0,
+	"awayPoint": 0
+}, {
+	"matchId": null,
+	"inning": 1,
+	"turn": "TOP/AWAY",
+	"strike": 1,
+	"ball": 2,
+	"out": 0,
+	"pitcher": null,
+	"batter": null,
+	"homePoint": 0,
+	"awayPoint": 0
+}, {
+	"matchId": null,
+	"inning": 1,
+	"turn": "TOP/AWAY",
+	"strike": 0,
+	"ball": 0,
+	"out": 0,
+	"pitcher": null,
+	"batter": null,
+	"homePoint": 0,
+	"awayPoint": 0
+}, {
+	"matchId": null,
+	"inning": 1,
+	"turn": "TOP/AWAY",
+	"strike": 1,
+	"ball": 0,
+	"out": 0,
+	"pitcher": null,
+	"batter": null,
+	"homePoint": 0,
+	"awayPoint": 0
+}, {
+	"matchId": null,
+	"inning": 1,
+	"turn": "TOP/AWAY",
+	"strike": 2,
+	"ball": 0,
+	"out": 0,
+	"pitcher": null,
+	"batter": null,
+	"homePoint": 0,
+	"awayPoint": 0
+}, {
+	"matchId": null,
+	"inning": 1,
+	"turn": "TOP/AWAY",
+	"strike": 3,
+	"ball": 0,
+	"out": 0,
+	"pitcher": null,
+	"batter": null,
+	"homePoint": 0,
+	"awayPoint": 0
+}, {
+	"matchId": null,
+	"inning": 1,
+	"turn": "BOT/HOME",
+	"strike": 0,
+	"ball": 0,
+	"out": 0,
+	"pitcher": null,
+	"batter": null,
+	"homePoint": 0,
+	"awayPoint": 0
+}]
 ```
 <br>
 
