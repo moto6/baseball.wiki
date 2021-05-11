@@ -1,5 +1,5 @@
 # 1. 사용가능한 API 목록
-- 서버 주소 : http://13.125.229.168:8080/ >> 이거아니에영 바꿀예정임다
+- 서버 주소 : http://3.35.226.74:8080/ >> 이거아니에영 바꿀예정임다
 
 <br>
 
@@ -30,7 +30,7 @@
 <br>
 
 ### 1. 게임목록화면 GET >> /games
-- 링크 : http://@@@/games
+- 링크 : http://3.35.226.74/games
 ```json
 [{
 	"matchId": 1,
@@ -65,28 +65,28 @@
 <br>
 
 ### 2. 게임진행화면(공격) >> /games/progress/offense
-- 링크 : http://@@@@/games/progress/offense
+- 링크 : http://3.35.226.74/games/progress/offense
 ```json
 
 ```
 <br>
 
 ### 3. 게임진행화면(수비) >> /games/progress/dffense
-- 링크 : http://@@@/games/progress/dffense
+- 링크 : http://3.35.226.74/games/progress/dffense
 ```json
 
 ```
 <br>
 
 ### 4. 게임별 모든정보 GET >> /games/{gameId}
-- 링크 : http://@@@/games/{gameId}
+- 링크 : http://3.35.226.74/games/{gameId}
 ```json
 
 ```
 <br>
 
-### 5. 팀별 승점 정보 GET >> //teams
-- 링크 : http://
+### 5. 팀별 승점 정보 GET >> /teams
+- 링크 : http://3.35.226.74/teams
 ```json
 [{
 	"teamId": 7,
