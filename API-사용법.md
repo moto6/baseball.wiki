@@ -143,7 +143,7 @@
 <br><br><br>
 
 ### 6. 팀 정보(숫자로) >> /teams/num/{teamId}
-- 링크 : http://3.35.226.74/teams/num/1
+- 링크 : http://3.35.226.74/teams/num/2
 ```json
 {
 	"teamId": 2,
