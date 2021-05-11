@@ -145,7 +145,24 @@
 ### 6. 팀 정보(숫자로) >> /teams/num/{teamId}
 - 링크 : http://3.35.226.74/teams/num/1
 ```json
-
+{
+	"teamId": 1,
+	"teamName": "Tigers",
+	"win": 10,
+	"lose": 10,
+	"draw": 2,
+	"victoryPoint": 32,
+	"members": [{
+		"name": "Seon Dong yeal",
+		"uniformNumber": 11,
+		"playedGames": 20,
+		"atBat": 5,
+		"hit": 8,
+		"ball": 11,
+		"strike": 20,
+		"battingAverage": null
+	}]
+}
 ```
 
 <br><br><br>
@@ -153,7 +170,24 @@
 ### 7. 팀 정보(문자로) >> /teams/{teamName}
 - 링크 : http://3.35.226.74/teams/Tigers
 ```json
-
+{
+	"teamId": 1,
+	"teamName": "Tigers",
+	"win": 10,
+	"lose": 10,
+	"draw": 2,
+	"victoryPoint": 32,
+	"members": [{
+		"name": "Seon Dong yeal",
+		"uniformNumber": 11,
+		"playedGames": 20,
+		"atBat": 5,
+		"hit": 8,
+		"ball": 11,
+		"strike": 20,
+		"battingAverage": null
+	}]
+}
 ```
 
 <br><br><br>
