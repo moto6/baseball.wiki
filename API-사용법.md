@@ -7,8 +7,8 @@
 |  번호  | 구분     | URL   |
 | :----: | :-----: | ----- |
 |1| 게임목록화면 |/games|
-|2| 게임진행화면(공격) |/games/progress/offense|
-|3| 게임진행화면(수비) |/games/progress/defense|
+|2| 게임진행화면(공격) |/games/offense/{gameId}|
+|3| 게임진행화면(수비) |/games/defense/{gameId}|
 |4| 게임별 모든정보 |/games/{gameId}|
 |5| 팀별 승점 정보 |/teams|
 |6| 팀 정보(숫자로) | /teams/num/{teamId}|
@@ -64,15 +64,15 @@
 ```
 <br>
 
-### 2. 게임진행화면(공격) >> /games/progress/offense
-- 링크 : http://3.35.226.74/games/progress/offense
+### 2. 게임진행화면(공격) >> /games/offense/{gameId}
+- 링크 : http://3.35.226.74/games/offense/1
 ```json
 
 ```
 <br>
 
-### 3. 게임진행화면(수비) >> /games/progress/dffense
-- 링크 : http://3.35.226.74/games/progress/dffense
+### 3. 게임진행화면(수비) >> /games/dffense/{gameId}
+- 링크 : http://3.35.226.74/games/dffense/1
 ```json
 
 ```
