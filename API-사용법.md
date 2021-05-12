@@ -7,8 +7,8 @@
 |  번호  | 구분     | URL   |
 | :----: | :-----: | ----- |
 |1| 게임목록화면 |/games|
-|2| 게임진행화면(공격) |/games/offense/{gameId}|
-|3| 게임진행화면(수비) |/games/defense/{gameId}|
+|2| 게임진행화면(공격) |/games/{gameId}/offense|
+|3| 게임진행화면(수비) |/games/{gameId}/defense|
 |4| 게임별 모든정보 |/games/{gameId}|
 |5| 팀별 승점 정보 |/teams|
 |6| 팀 정보(숫자로) | /teams/num/{teamId}|
@@ -31,11 +31,20 @@
 |2| 경기 종료하기 |/games/end/{gameId}|
 |3| 경기 진행(투수 공던지기) |/games/throws/{gameId}|
 
+- 기존(변경 전) : 
+  - /games/start/{gameId}
+  - /games/end/{gameId}
+  - /games/throws/{gameId}
+- 수정(변경 후) : 
+  - /games/{gameId}/start
+  - /games/{gameId}/end
+  - /games/{gameId}/throws
+
 - 포스트맨 혹은 curl 명령어를 통한 POST 요청을 보내는 예시
 - 1번 : 게임 시작하기(start)
   - REQUEST : iOS >> Server 보내기
   ```shell
-  curl -X POST http://3.35.226.74/games/start/1
+  curl -X POST http://3.35.226.74/games/1/start
   ```
   - RESPONSE : iOS << Server 응답
   ```
@@ -49,7 +58,7 @@
 - 2번 : 게임 종료하기(end)
   - REQUEST : iOS >> Server 보내기
   ```shell
-  curl -X POST http://3.35.226.74/games/end/1
+  curl -X POST http://3.35.226.74/games/1/end
   ```
   - RESPONSE : iOS << Server 응답
   ```
@@ -62,7 +71,7 @@
 - 3번 : 게임 진행하기, 방어팀의 투수 공 던지기(throws)
   - REQUEST : iOS >> Server 보내기
   ```shell
-  curl -X POST http://3.35.226.74/games/throws/1
+  curl -X POST http://3.35.226.74/games/1/throws
   ```
   - RESPONSE : iOS << Server 응답
   ```
@@ -124,8 +133,8 @@
 ```
 <br>
 
-### 2. 게임진행화면(공격) >> /games/offense/{gameId}
-- 링크 : http://3.35.226.74/games/offense/1
+### 2. 게임진행화면(공격) >> /games/{gameId}/offense
+- 링크 : http://3.35.226.74/games/1/offense
 ```json
 {
     "matchId": 13,
@@ -147,8 +156,8 @@
 ```
 <br>
 
-### 3. 게임진행화면(수비) >> /games/defense/{gameId}
-- 링크 : http://3.35.226.74/games/defense/1
+### 3. 게임진행화면(수비) >> /games/{gameId}/defense
+- 링크 : http://3.35.226.74/games/1/defense
 ```json
 {
     "matchId": 13,
