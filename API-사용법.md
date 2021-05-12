@@ -74,35 +74,45 @@
 ### 1. 게임목록화면 GET >> /games
 - 링크 : http://3.35.226.74/games
 ```json
-[{
-	"matchId": 1,
-	"home": "Tigers",
-	"away": "Bears"
-}, {
-	"matchId": 2,
-	"home": "Bears",
-	"away": "Twins"
-}, {
-	"matchId": 3,
-	"home": "Twins",
-	"away": "Dinos"
-}, {
-	"matchId": 4,
-	"home": "Dinos",
-	"away": "Lions"
-}, {
-	"matchId": 5,
-	"home": "Lions",
-	"away": "Eagles"
-}, {
-	"matchId": 6,
-	"home": "Eagles",
-	"away": "Giants"
-}, {
-	"matchId": 7,
-	"home": "Giants",
-	"away": "Tigers"
-}]
+{
+    "matchUpList": [
+        {
+            "matchId": 1,
+            "home": "Tigers",
+            "away": "Bears"
+        },
+        {
+            "matchId": 2,
+            "home": "Bears",
+            "away": "Twins"
+        },
+        {
+            "matchId": 3,
+            "home": "Twins",
+            "away": "Dinos"
+        },
+        {
+            "matchId": 4,
+            "home": "Dinos",
+            "away": "Lions"
+        },
+        {
+            "matchId": 5,
+            "home": "Lions",
+            "away": "Eagles"
+        },
+        {
+            "matchId": 6,
+            "home": "Eagles",
+            "away": "Giants"
+        },
+        {
+            "matchId": 7,
+            "home": "Giants",
+            "away": "Tigers"
+        }
+    ]
+}
 ```
 <br>
 
