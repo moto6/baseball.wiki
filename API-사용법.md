@@ -15,12 +15,12 @@
 |7| 팀 정보(문자로) | /teams/{teamName}|
 
 > 5월 13일 수정
-- 기존 (변경 전) : 
-  - /games/offense/{gameId}
-  - /games/defense/{gameId}
-- 수정 (변경 후) : 
-  - /games/{gameId}/offense
-  - /games/{gameId}/defense
+ - 기존 (변경 전) : 
+   - /games/offense/{gameId}
+   - /games/defense/{gameId}
+ - 수정 (변경 후) : 
+   - /games/{gameId}/offense
+   - /games/{gameId}/defense
 
 <br>
 
@@ -30,7 +30,7 @@
 |1| 경기 시작하기 |/games/start/{gameId}|
 |2| 경기 종료하기 |/games/end/{gameId}|
 |3| 경기 진행(투수 공던지기) |/games/throws/{gameId}|
-
+> 5월 13일 수정
 - 기존(변경 전) : 
   - /games/start/{gameId}
   - /games/end/{gameId}
