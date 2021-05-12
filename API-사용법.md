@@ -27,7 +27,7 @@
 - 1번 : 게임 시작하기(start)
   - REQUEST : iOS >> Server 보내기
   ```shell
-  curl -X POST http://localhost:8080/games/start/1
+  curl -X POST http://3.35.226.74/games/start/1
   ```
   - RESPONSE : iOS << Server 응답
   ```
@@ -41,7 +41,7 @@
 - 2번 : 게임 종료하기(end)
   - REQUEST : iOS >> Server 보내기
   ```shell
-  curl -X POST http://localhost:8080/games/end/1
+  curl -X POST http://3.35.226.74/games/end/1
   ```
   - RESPONSE : iOS << Server 응답
   ```
@@ -54,7 +54,7 @@
 - 3번 : 게임 진행하기, 방어팀의 투수 공 던지기(throws)
   - REQUEST : iOS >> Server 보내기
   ```shell
-  curl -X POST http://localhost:8080/games/throws/1
+  curl -X POST http://3.35.226.74/games/throws/1
   ```
   - RESPONSE : iOS << Server 응답
   ```
