@@ -87,8 +87,8 @@
 ```
 <br>
 
-### 3. 게임진행화면(수비) >> /games/dffense/{gameId}
-- 링크 : http://3.35.226.74/games/dffense/1
+### 3. 게임진행화면(수비) >> /games/defense/{gameId}
+- 링크 : http://3.35.226.74/games/defense/1
 ```json
 {
     "matchId": 13,
