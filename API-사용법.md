@@ -67,14 +67,46 @@
 ### 2. 게임진행화면(공격) >> /games/offense/{gameId}
 - 링크 : http://3.35.226.74/games/offense/1
 ```json
-
+{
+    "matchId": 13,
+    "away": "awayteam to string",
+    "home": "hometeam to string",
+    "inning": 1,
+    "offenseTeam": "offenseTeam to String",
+    "firstBase": [],
+    "secondBase": [],
+    "thirdBase": [],
+    "pitcher": "kim",
+    "batter": "dong",
+    "strike": 0,
+    "ball": 0,
+    "out": 0,
+    "homePoint": 0,
+    "awayPoint": 0
+}
 ```
 <br>
 
 ### 3. 게임진행화면(수비) >> /games/dffense/{gameId}
 - 링크 : http://3.35.226.74/games/dffense/1
 ```json
-
+{
+    "matchId": 13,
+    "away": "awayteam to string",
+    "home": "hometeam to string",
+    "inning": 1,
+    "offenseTeam": "offenseTeam to String",
+    "firstBase": [],
+    "secondBase": [],
+    "thirdBase": [],
+    "pitcher": "kim",
+    "batter": "dong",
+    "strike": 0,
+    "ball": 0,
+    "out": 0,
+    "homePoint": 0,
+    "awayPoint": 0
+}
 ```
 <br>
 
