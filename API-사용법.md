@@ -24,6 +24,49 @@
 |3| |||
 |4| |||
 
+- 포스트맨 혹은 curl 명령어를 통한 POST 요청을 보내는 예시
+- 1번 : 게임 시작하기(start)
+  - REQUEST : iOS >> Server 보내기
+  ```
+  curl -X POST http://localhost:8080/games/start/1
+  ```
+  - RESPONSE : iOS << Server 응답
+  ```
+  {
+    "code": 200,
+    "status": "OK",
+    "explanation": ""
+  }
+  ```
+
+- 2번 : 게임 종료하기(end)
+  - REQUEST : iOS >> Server 보내기
+  ```
+  curl -X POST http://localhost:8080/games/end/1
+  ```
+  - RESPONSE : iOS << Server 응답
+  ```
+  {
+    "code": 200,
+    "status": "OK",
+    "explanation": ""
+  }
+  ```
+- 3번 : 게임 진행하기, 방어팀의 투수 공 던지기(throws)
+  - REQUEST : iOS >> Server 보내기
+  ```
+  curl -X POST http://localhost:8080/games/throws/1
+  ```
+  - RESPONSE : iOS << Server 응답
+  ```
+  {
+    "code": 200,
+    "status": "OK",
+    "explanation": ""
+  }
+  ```
+
+
 <br><br><br>
 
 # 2. Response 포맷
