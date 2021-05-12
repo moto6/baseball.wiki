@@ -14,6 +14,14 @@
 |6| 팀 정보(숫자로) | /teams/num/{teamId}|
 |7| 팀 정보(문자로) | /teams/{teamName}|
 
+> 5월 13일 수정
+- 기존 (변경 전) : 
+  - /games/offense/{gameId}
+  - /games/defense/{gameId}
+- 수정 (변경 후) : 
+  - /games/{gameId}/offense
+  - /games/{gameId}/defense
+
 <br>
 
 ### POST
